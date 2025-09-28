@@ -1,0 +1,10 @@
+template: testify
+packages:
+  github.com/gabe-dev-svc/golangpractice/ifaces:
+    config:
+      all: true
+      dir: mocks/
+      filename: "{{.InterfaceName}}.go"
+      structname: '{{.Mock}}{{.InterfaceName}}'
+      recursive: true
+      pkgname: mocks
